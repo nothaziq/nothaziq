@@ -36,7 +36,7 @@
       <br /><br />
       <code>FastAPI</code> <code>React 19</code> <code>Scikit-Learn</code> <code>TMDB API</code>
       <br />
-      <a href="https://cine-match.up.railway.app/">Live demo</a>
+      <a href="https://cine-match-eta-jet.vercel.app/">Live demo</a>
     </td>
     <td width="50%">
       <h4>🕹️ GameDeck Explorer</h4>
