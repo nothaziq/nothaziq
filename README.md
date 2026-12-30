@@ -66,7 +66,7 @@
 </table>
 
 <div align="center">
-  <a href="https://portfolio-dusky-delta-41.vercel.app/">🌐 See the full portfolio →</a>
+  <a href="https://haziq.codes/">🌐 See the full portfolio →</a>
 </div>
 
 ---
